@@ -7,7 +7,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
-[![Nuwa](https://img.shields.io/badge/Made%20with-女娲.skill-orange)](https://github.com/alchaincyf/nuwa-skill)
+
 
 <br>
 
@@ -214,20 +214,6 @@ npx skills add liangfeiiiii/ding-yuanying-skill
 
 ---
 
-## 这个 Skill 是怎么造出来的
-
-由 [女娲.skill](https://github.com/alchaincyf/nuwa-skill) 生成。
-
-女娲的工作流程：输入一个名字 → 深度调研 → 提炼心智模型 → 构建 SKILL.md → 质量验证。
-
-想蒸馏其他人？安装女娲：
-
-```bash
-npx skills add alchaincyf/nuwa-skill
-```
-
-然后说「蒸馏一个 XXX」就行了。
-
 ---
 
 ## 仓库结构
@@ -242,19 +228,6 @@ ding-yuanying-skill/
 ```
 
 ---
-
-## 更多 .skill
-
-女娲已蒸馏的其他人物，每个都可独立安装：
-
-| 人物 | 领域 | 安装 |
-|------|------|------|
-| [特朗普.skill](https://github.com/alchaincyf/trump-skill) | 谈判/权力/交易 | `npx skills add alchaincyf/trump-skill` |
-| [乔布斯.skill](https://github.com/alchaincyf/steve-jobs-skill) | 产品/品味/聚焦 | `npx skills add alchaincyf/steve-jobs-skill` |
-| [马斯克.skill](https://github.com/alchaincyf/elon-musk-skill) | 工程/成本/第一性原理 | `npx skills add alchaincyf/elon-musk-skill` |
-| [芒格.skill](https://github.com/alchaincyf/munger-skill) | 投资/多元思维/逆向思考 | `npx skills add alchaincyf/munger-skill` |
-
-想蒸馏更多人？用 [女娲.skill](https://github.com/alchaincyf/nuwa-skill)，输入任何名字即可。
 
 ---
 
@@ -272,8 +245,4 @@ MIT — 随便用，随便改，随便蒸馏。
 |------|------|
 | 🐙 GitHub | [liangfeiiiii](https://github.com/liangfeiiiii) |
 
-<div align="center">
 
-*Made with [女娲.skill](https://github.com/alchaincyf/nuwa-skill)*
-
-</div>
